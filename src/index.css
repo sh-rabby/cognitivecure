@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: 94 131 119;     /* #5E8377 */
+  --color-soft-tint: 237 242 240; /* #EDF2F0 */
+  --color-cream: 249 248 246;     /* #F9F8F6 */
+  --color-taupe: 154 138 115;     /* #9A8A73 */
+  --color-charcoal: 45 51 49;     /* #2D3331 */
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    color: rgb(var(--color-charcoal));
+    background-color: rgb(var(--color-cream));
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.25rem;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(var(--color-cream));
+}
+::-webkit-scrollbar-thumb {
+  background: #C4B7A4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-taupe));
+}
